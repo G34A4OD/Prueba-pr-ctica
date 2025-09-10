@@ -1,0 +1,57 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_race"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/imgPersona"
+        android:layout_width="253dp"
+        android:layout_height="341dp"
+        android:layout_marginBottom="88dp"
+        android:src="@drawable/persona"
+        app:layout_constraintBottom_toTopOf="@id/btnPensar"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/imgPensamiento"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/car_placeholder"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/imgPersona"
+        app:layout_constraintStart_toStartOf="@id/imgPersona"
+        app:layout_constraintEnd_toEndOf="@id/imgPersona"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- ProgressBar encima de la persona mientras piensa -->
+    <ProgressBar
+        android:id="@+id/progressPensando"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/imgPersona"
+        app:layout_constraintStart_toStartOf="@id/imgPersona"
+        app:layout_constraintEnd_toEndOf="@id/imgPersona"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Botón para pensar -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnPensar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="80dp"
+        android:background="@drawable/btn_descarga"
+        android:text="Pensar"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

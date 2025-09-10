@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- paleta de colores -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#FF9F9D92</color>
+    <color name="azul">#04608B</color>
+    <color name="celeste">#886CA9C2</color>
+
+    <!-- Colores primarios - Azul marino -->
+    <color name="colorPrimary">#0A3D62</color>
+    <color name="colorPrimaryDark">#071F30</color>
+    <color name="colorPrimaryLight">#3C6382</color>
+    <color name="colorPrimaryVeryLight">#82CCDD</color>
+
+    <!-- Colores secundarios - Grises -->
+    <color name="colorSecondary">#616161</color>
+    <color name="colorSecondaryDark">#373737</color>
+    <color name="colorSecondaryLight">#9E9E9E</color>
+    <color name="colorSecondaryVeryLight">#E0E0E0</color>
+
+    <!-- Colores de texto -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTextHint">#BDBDBD</color>
+    <color name="colorTextOnPrimary">#FFFFFF</color>
+
+    <!-- Colores de fondo -->
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+    <color name="colorDivider">#EEEEEE</color>
+</resources>
